@@ -1,0 +1,6 @@
+
+[Qithub,仕様,bot,mastodon]
+
+<kbd>この記事はQiitaユーザーのコラボ記事です。[GitHub](https://github.com/Qithub-BOT/items/)にプルリクをあげると編集できます。</kbd>
+
+----
