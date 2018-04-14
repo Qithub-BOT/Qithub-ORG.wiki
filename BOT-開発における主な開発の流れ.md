@@ -1,4 +1,4 @@
-([scripts #6](https://github.com/Qithub-BOT/scripts/issues/6))
+参考:([scripts #6](https://github.com/Qithub-BOT/scripts/issues/6))
 
 1. コーディングする
 2. 悩んだら issue or Qiitadon でヘルプを求める
