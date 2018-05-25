@@ -1,3 +1,5 @@
+これは  リポジトリの[ issue をアーカイブ]()したものです。
+
 # ItemsのISSUE_TEMPLATE.mdと同期
 
 - 2017/09/28 09:21 by KEINOS

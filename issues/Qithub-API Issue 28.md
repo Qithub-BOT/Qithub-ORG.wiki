@@ -1,3 +1,5 @@
+これは  リポジトリの[ issue をアーカイブ]()したものです。
+
 # SideCI Demo Pull Request
 
 - 2017/10/15 20:39 by KEINOS

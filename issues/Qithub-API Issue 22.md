@@ -1,3 +1,5 @@
+これは  リポジトリの[ issue をアーカイブ]()したものです。
+
 # PULL_REQUEST_TEMPLATE.md の簡略化
 
 - 2017/10/07 14:27 by hidao80
