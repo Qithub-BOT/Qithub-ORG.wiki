@@ -21,6 +21,7 @@
 ##### 335236627
 
 2017/10/09 17:58 by KEINOS
+
 とりあえず 新着Qiita記事 を取得するスクリプトを Qithub API 対応させましたので、こちらもマージお願いします。
 
 ### DEV環境のテスト動作
@@ -34,6 +35,7 @@ https://blog.keinos.com/qithub_dev/?process=get-qiita-new-items&max_items=1
 ##### 335257969
 
 2017/10/09 19:09 by hidao80
+
 👍😄🙆
 
 動作確認しました。いよいよ BOT が動き出し始めましたね！

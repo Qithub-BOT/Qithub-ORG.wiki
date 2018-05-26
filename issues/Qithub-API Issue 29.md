@@ -21,6 +21,7 @@
 ##### 337136109
 
 2017/10/17 06:56 by KEINOS
+
 PHP_CodeSniffer detected 14 issues on 98a406d52f435203a6c2981deb418422e9e7bd62
 Visit https://sideci.com/gh/104321470/pull_requests/29 to review the issues.
 
@@ -32,6 +33,7 @@ Visit https://sideci.com/gh/104321470/pull_requests/29 to review the issues.
 ##### 337139817
 
 2017/10/17 07:14 by KEINOS
+
 OMG 😨 
 
 `@SuppressWarnings`ってどうやるのーん
@@ -45,6 +47,7 @@ OMG 😨
 ##### 337143512
 
 2017/10/17 07:31 by hidao80
+
 👍
 
 SideCI って面白！😆
@@ -54,6 +57,7 @@ SideCI って面白！😆
 ##### 337147812
 
 2017/10/17 07:50 by hidao80
+
 こう書くと良いかも。
 
 フラッシュアイディーあっ！(ルストハリケーン！のふしで)
@@ -72,6 +76,7 @@ function dump($var){
 ##### 337147835
 
 2017/10/17 07:50 by KEINOS
+
 なんか、スッゲーできる空想の自分に叱られてるみたい。 😆 
 
 
@@ -80,6 +85,7 @@ function dump($var){
 ##### 338419629
 
 2017/10/21 17:39 by KEINOS
+
 `@SuppressWarnings`は`@SuppressWarnings(PHPMD)`の記述で有効になりました。
 
 ```

@@ -48,6 +48,7 @@ $ git reset --hard origin/master
 ##### 341978032
 
 2017/11/05 14:41 by hidao80
+
 嫌な予感がします。🤔
 
 origin の参照先 URL は本当に https://github.com/Qithub-BOT/scripts.git ですか？
@@ -63,6 +64,7 @@ origin の参照先 URL は本当に https://github.com/Qithub-BOT/scripts.git �
 ##### 341979646
 
 2017/11/05 15:04 by KEINOS
+
 > origin の参照先 URL は本当に https://github.com/Qithub-BOT/scripts.git ですか？
 
 以下のように確認してみたのですが、合っているっぽいんですよね。
@@ -81,6 +83,7 @@ origin  https://github.com/Qithub-BOT/scripts.git (push)
 ##### 341980316
 
 2017/11/05 15:12 by hidao80
+
 >あ、DEV側のファイルでリモートの master にコミットされていないものが、あるの、か？
 
 次はその線が怪しいですね。
@@ -92,6 +95,7 @@ origin  https://github.com/Qithub-BOT/scripts.git (push)
 ##### 341980627
 
 2017/11/05 15:17 by hidao80
+
 フラッシュアイデアですか、**ローカルのブランチが master でない**可能性はないですか？
 
 -----
@@ -99,6 +103,7 @@ origin  https://github.com/Qithub-BOT/scripts.git (push)
 ##### 341985035
 
 2017/11/05 16:19 by KEINOS
+
 > っていうか、`$ git pull` では上手くいかない？ 
 
 NGでした。
@@ -112,6 +117,7 @@ NGでした。
 ##### 341985233
 
 2017/11/05 16:22 by KEINOS
+
 今晩中にやっつけたいので 明日まで 😎 で進めていいですか？
 
 -----
@@ -119,6 +125,7 @@ NGでした。
 ##### 341998364
 
 2017/11/05 19:29 by KEINOS
+
 [#43](https://github.com/Qithub-BOT/scripts/issues/43#issue-271280199) の「 😎 🙏 」と合わせて対応することに 😎 
 
 -----
@@ -126,6 +133,7 @@ NGでした。
 ##### 342004157
 
 2017/11/05 20:47 by hidao80
+
 👍👌😎🙏
 
 -----
@@ -133,6 +141,7 @@ NGでした。
 ##### 342093185
 
 2017/11/06 09:32 by KEINOS
+
 あれ？ちゃんと動いている・・・
 https://qiitadon.com/@qithub/98956424559491669
 なんぞ？原因がわからんコミットちゃん #明日まで様子見
@@ -142,6 +151,7 @@ https://qiitadon.com/@qithub/98956424559491669
 ##### 343359999
 
 2017/11/10 02:51 by KEINOS
+
 PR #47 のDEV環境で正常動作確認。マージ後、修復されている（はず）
 
 
@@ -150,6 +160,7 @@ PR #47 のDEV環境で正常動作確認。マージ後、修復されている�
 ##### 343364239
 
 2017/11/10 03:23 by hidao80
+
 👍
 
 -----
@@ -157,6 +168,7 @@ PR #47 のDEV環境で正常動作確認。マージ後、修復されている�
 ##### 343506318
 
 2017/11/10 15:39 by KEINOS
+
 デプロイ（本稼働）先で動作確認できたので close し 💪 
 
 https://qiitadon.com/@qithub/98980819319668918
@@ -166,4 +178,5 @@ https://qiitadon.com/@qithub/98980819319668918
 ##### 343521589
 
 2017/11/10 16:34 by hidao80
+
 👍👏😄

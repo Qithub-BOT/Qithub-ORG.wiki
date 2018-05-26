@@ -48,6 +48,7 @@ https://qiita.com/popular-items
 ##### 344493938
 
 2017/11/15 05:57 by KEINOS
+
 あいやクローズしちゃった。
 
 -----
@@ -55,6 +56,7 @@ https://qiita.com/popular-items
 ##### 344518186
 
 2017/11/15 08:18 by hidao80
+
 ∑👍（ﾟ∀ﾟ👍）ｲｶｽ!!
 
 差分なら、トゥートに収まりそうですね！
@@ -64,6 +66,7 @@ https://qiita.com/popular-items
 ##### 344601078
 
 2017/11/15 14:02 by KEINOS
+
 👍 
 
 実装用に専用のブランチを作成しました。これに fork 先でコミットして行きます。
@@ -74,6 +77,7 @@ https://github.com/Qithub-BOT/scripts/tree/add-tooting_popular_qiita_items-20171
 ##### 346770396
 
 2017/11/24 08:29 by KEINOS
+
 PR #67 でプラグインを作成しました。プラグインなので、トゥートはできないです。
 
 https://blog.keinos.com/qithub_dev/?plugin_name=popular-qiita-items&mode=debug
@@ -87,6 +91,7 @@ https://blog.keinos.com/qithub_dev/?plugin_name=popular-qiita-items&mode=debug
 ##### 391572274
 
 2018/05/24 02:59 by KEINOS
+
 プラグインから Qithubコマンドに名称が変更されたことにより、実装はするものとして、一旦この issue は close してもいいのではないかと思います。
 
 問題なければ close お願いし 💪 

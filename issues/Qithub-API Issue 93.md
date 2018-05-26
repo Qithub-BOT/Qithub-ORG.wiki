@@ -30,6 +30,7 @@ Qiitadonのbot運用ルールがまだ用意できてないのでそれに沿っ
 ##### 379670295
 
 2018/04/09 08:10 by KEINOS
+
 > (#ruby などの)タグタイムラインの殆どがqithubのトゥートで埋められてしまう
 
 @tomoasleep (cc: @hidao80, @htomine )
@@ -46,6 +47,7 @@ PR 内容は LGTM なので @hidao80 さん的に OK ならマージお願いし
 ##### 379688551
 
 2018/04/09 09:18 by hidao80
+
 LGTM 
 
 @tomoasleep (cc: @htomine, @KEINOS) ご迷惑をおかけしております。
@@ -63,6 +65,7 @@ QiitaとQiitadon、およびそれらの利用者の皆様によりよい利用�
 ##### 379690711
 
 2018/04/09 09:26 by KEINOS
+
 @hidao80  マージありがとうござい 💪!
 
 @tomoasleep (cc: @htomine ) 🙇 Qithub-BOT を今後ともよろしくお願いいたします！
@@ -72,6 +75,7 @@ QiitaとQiitadon、およびそれらの利用者の皆様によりよい利用�
 ##### 379953507
 
 2018/04/10 02:27 by tomoasleep
+
 > QiitaとQiitadon、およびそれらの利用者の皆様によりよい利用環境を提供するのが本Oganizationの一つの目標でもあります。
 
 はい、Qiitadon利用者の投稿時の通知など、便利な機能をユーザーの皆様に提供してくださりありがとうございます。

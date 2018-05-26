@@ -54,6 +54,7 @@ https://blog.keinos.com/qithub_dev/includes/manual/
 ##### 355912351
 
 2018/01/08 09:02 by KEINOS
+
 ### Travis CI 
 
 新サーバーに Jenkins 入れようと思ったのですが、 Side CI 同様に OSS なら無料っぽい Travis CI でもいいんじゃないかと思ってきました。
@@ -66,6 +67,7 @@ https://blog.keinos.com/qithub_dev/includes/manual/
 ##### 355924004
 
 2018/01/08 10:00 by hidao80
+
 ### フォルダ新設の件 (/docs、/test ) 
 
 おおー、いいですね！ 自動テスト、自動ドキュメント生成興味あります！ やって見ましょう！👍😁
@@ -82,6 +84,7 @@ travis-CI と言えば、現在私 Qithub-BOT/items の textlint (日本語構�
 ##### 391568153
 
 2018/05/24 02:32 by KEINOS
+
 本リポジトリ（Qithub-API）の issue 整理でクロールしています。
 
 ちょいちょい、各々のリポジトリで CI と UnitTest（PHPUnit）を試しているので、この issue も close していいのではないかと思いますが、ノープロでしたらおてすきに close お願いし 💪 

@@ -127,6 +127,7 @@
 ##### 353544246
 
 2017/12/22 08:01 by hidao80
+
 LGTM👍
 
 ひとつ気になることが。**有効な extension のリストをシステム側に持たせると良い**と思います。
@@ -140,6 +141,7 @@ Git 上ではブランクにしておき、各々の実行環境(=clone 先)で�
 ##### 353545784
 
 2017/12/22 08:11 by KEINOS
+
 > **有効な extension のリストをシステム側に持たせると良い**と思います。
 
 👍 確かに、現在は [**今の設定をハードコードしている**](https://github.com/Qithub-BOT/scripts/blob/master/index.php#L40-L46)ので、どこぞの `conf` に記載する方向にした方がいいですね。  🙆‍♂️ 対応し 💪 
@@ -156,6 +158,7 @@ Git 上ではブランクにしておき、各々の実行環境(=clone 先)で�
 ##### 353546265
 
 2017/12/22 08:14 by KEINOS
+
 違った。`@qithub:help --help`がヘルプの概要で、`@qithub:help` は Qithub のコマンドの使い方が表示されるべきですね。
 
 
@@ -164,6 +167,7 @@ Git 上ではブランクにしておき、各々の実行環境(=clone 先)で�
 ##### 353546963
 
 2017/12/22 08:19 by KEINOS
+
 ###  コマンドの進捗
 #### `@qithub:help` の動作
 https://blog.keinos.com/qithub_dev/?plugin_name=help&args=
@@ -180,6 +184,7 @@ https://blog.keinos.com/qithub_dev/?plugin_name=help&args=extension
 ##### 353553903
 
 2017/12/22 09:00 by hidao80
+
 LGTM👍
 
 ### 相談
@@ -191,6 +196,7 @@ LGTM👍
 ##### 353562374
 
 2017/12/22 09:47 by KEINOS
+
 > `@qithub:help extension` とするのならば、`@qithub:help --help` と同じ出力をする `@qithub:help help` も有効にした方が良い？
 
 `:help extension` は`help`プラグイン内で "extension" を引数に処理するものですが、`:help --help`は他プラグイン同様`info.json`に記載する内容なので、`:help help`を有効にする場合は同じ項目を２箇所に記載しないといけなくなります。
@@ -235,6 +241,7 @@ https://blog.keinos.com/qithub_dev/?plugin_name=help&args=roll-dice
 ##### 353602061
 
 2017/12/22 13:50 by hidao80
+
 >確認ですが、@qithub:help roll-dice が @qithub:roll-dice --help と同じという認識でしょうか？
 
 確認してくださってありがとうございます🙇‍♂️。当方**圧倒的勘違い**をしておりました。
@@ -318,6 +325,7 @@ roll-dice
 ##### 353621779
 
 2017/12/22 15:40 by KEINOS
+
 > 前述の@qithub:help extension はBOT が**実行可能な拡張子のリストを表示する**ものであって、**動作可能なプラグインのリストではない**のが正しい認識ですよね？
 
 はい。"extension" は実行可能なプログラムの拡張子なので、確かに "plugins" も必要かと良いと思います。
@@ -338,6 +346,7 @@ roll-dice
 ##### 353698155
 
 2017/12/23 01:15 by hidao80
+
 👍
 
 -----
@@ -345,6 +354,7 @@ roll-dice
 ##### 355929756
 
 2018/01/08 10:26 by KEINOS
+
 ### `info.json` に `require` が必要かも（プラグインから他のプラグイン呼び出し）
 
 `system/` と `plugins/` のスクリプト統合にあたって、toot 済みかのデータを保持する `data-io` や、実際に toot するためにアクセストークンが必要など、プラグインによっては[本体スクリプト側で保持している情報が必要なもの](https://github.com/Qithub-BOT/scripts/tree/master/system)があります。
@@ -448,6 +458,7 @@ roll-dice
 ##### 355946710
 
 2018/01/08 11:50 by hidao80
+
 callback システムおよびフォーマット 👍 。
 
 `system/` に対応するプラグインから `plugins/` が呼べるということは、その逆もできないと統合できないですものね。
@@ -465,6 +476,7 @@ Python、Ruby、Golang、Perl などは**危険が危ない**と考えます。�
 ##### 355963022
 
 2018/01/08 13:14 by KEINOS
+
 ### 再帰問題
 
 > 「プラグインからプラグインが呼べる」ということは再帰が可能になりますよね？ 再帰呼び出しされたときは、サーバリソースを使いつくす or プロセスの寿命限界まで動作することになるのでしょうか？ 🤔
@@ -485,6 +497,7 @@ Python、Ruby、Golang、Perl などは**危険が危ない**と考えます。�
 ##### 355975265
 
 2018/01/08 14:06 by hidao80
+
 ### 対案 A
 
 > `timeout 1 sleep 3`
@@ -504,6 +517,7 @@ Python、Ruby、Golang、Perl などは**危険が危ない**と考えます。�
 ##### 355990375
 
 2018/01/08 15:03 by KEINOS
+
 >> `timeout 1 sleep 3`
 >> sleep 3`が途中でkillされて、1秒で処理が完了する。timeoutした場合の返り値は124
 
@@ -537,6 +551,7 @@ There is NO WARRANTY, to the extent permitted by law.
 ##### 356182158
 
 2018/01/09 05:11 by KEINOS
+
 #### `timeout()` は使えそう
 
 新サーバーで下記 paiza.IO のテストと同じことをテストしてみましたが、想定通りの動きでした。
@@ -550,6 +565,7 @@ https://paiza.io/projects/JbuWtns0O0W445TP48oZhg
 ##### 360001793
 
 2018/01/24 02:37 by KEINOS
+
 ## 相談：プラグインの戻り値の型
 
 プラグインが別のプラグイン呼び出しができるようになったことで、プラグインの処理結果の戻り値の型（Qithub**デコード**を行った後の`value`値の型）をどう伝えるか悩んでいます。
@@ -571,6 +587,7 @@ https://paiza.io/projects/JbuWtns0O0W445TP48oZhg
 ##### 366415895
 
 2018/02/17 04:32 by hidao80
+
 ## プラグインの戻り値の型：B案
 
 パティーン 1. に 👍 
@@ -585,6 +602,7 @@ https://paiza.io/projects/JbuWtns0O0W445TP48oZhg
 ##### 366417929
 
 2018/02/17 05:18 by KEINOS
+
 > **標準出力のように1本のStringとして返す**のが良いのではないでしょうか
 
 つまり、プラグイン A が他のプラグイン B の実行結果を取得したい場合、
@@ -604,6 +622,7 @@ https://paiza.io/projects/JbuWtns0O0W445TP48oZhg
 ##### 391566414
 
 2018/05/24 02:21 by KEINOS
+
 プラグインが Qithub コマンドに名前変更され、専用リポジトリが設置されたことにともない、`info.json` のフォーマットに関する仕様も [Qithub コマンドのリポジトリの Wiki](https://github.com/Qithub-BOT/Qithub-CMD/wiki) に統合したいと思います。
 
 問題なければ close お願いし 💪 

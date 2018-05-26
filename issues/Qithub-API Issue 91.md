@@ -48,6 +48,7 @@ http://qithub.tk/api/version/
 ##### 359147635
 
 2018/01/20 05:41 by KEINOS
+
 ## MeCab
 オープンソースの形態素解析エンジン。[[Wikipedia](https://ja.wikipedia.org/wiki/MeCab)]
 
@@ -64,6 +65,7 @@ http://qithub.tk/api/version/
 ##### 359149133
 
 2018/01/20 06:17 by KEINOS
+
 ## word2vec
 
 単語の意味を類推させる AI アプリ。
@@ -89,6 +91,7 @@ Qithub BOT の人口無脳なトゥートに使えるのではないかと。あ
 ##### 359149770
 
 2018/01/20 06:30 by KEINOS
+
 ## RipGrep（rg）
 
 爆速テキスト grep 検索ツール。
@@ -105,6 +108,7 @@ BOTのフォロワーが「いいね」（「お気に入り」や「ブース�
 ##### 375948604
 
 2018/03/25 06:25 by hidao80
+
 ## markdown-it-mathjax
 
 Markdown中にLatex記法で数式を埋め込めるjavascriptライブラリ。
@@ -117,6 +121,7 @@ Markdown中にLatex記法で数式を埋め込めるjavascriptライブラリ。
 ##### 375951880
 
 2018/03/25 07:44 by KEINOS
+
 > markdown-it-mathjax
 
 おぉ、Javascript とな。
@@ -129,6 +134,7 @@ Pandoc とかも入れてみます？
 ##### 375955848
 
 2018/03/25 09:08 by hidao80
+
 おぅ…そうでした、**BOTはトゥート文字列を返す**のであって、レイアウト等を調節したいわばHTML組版まではできない（やったところでQiitadonにサニタイズされる）のでした。😓
 
 markdown-it-mathjax は不要です。どっちかっていうと、Qiitadonに実装してもらいたい😅
@@ -138,6 +144,7 @@ markdown-it-mathjax は不要です。どっちかっていうと、Qiitadonに�
 ##### 375956049
 
 2018/03/25 09:11 by KEINOS
+
 > Qiitadonに実装してもらいたい😅
 
 ほんとに。まぁ、私はTeXはほとんど使わないんですけども 😅
@@ -148,6 +155,7 @@ markdown-it-mathjax は不要です。どっちかっていうと、Qiitadonに�
 ##### 391571045
 
 2018/05/24 02:51 by KEINOS
+
 当リポジトリ Qithub-API の issue 整理でクロール中。
 
 http://qithub.tk/api/version/ で各種インストール済み言語やプログラムがリアルタイムで確認できるようになったので、問題なければ鼻をほじりながら close お願いし 💪 
@@ -158,6 +166,7 @@ http://qithub.tk/api/version/ で各種インストール済み言語やプロ�
 ##### 391575360
 
 2018/05/24 03:20 by hidao80
+
 当座、アクセス制限なしでもいいと思います。
 
 ロボットクローキングだけは拒否しておくといいかもですね。metaタグだけでお行儀の良いクローラは拒否できたはず。
@@ -167,6 +176,7 @@ http://qithub.tk/api/version/ で各種インストール済み言語やプロ�
 ##### 391583142
 
 2018/05/24 04:18 by KEINOS
+
 > 当座、アクセス制限なしでもいいと思います。
 
 ガッテン承知の助 👍 

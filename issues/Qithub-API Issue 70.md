@@ -43,6 +43,7 @@ https://qiitadon.com/@qithub/99086657870456497
 ##### 347884669
 
 2017/11/29 14:55 by hidao80
+
 ABC 順に 👍
 
 杞憂だとは思いますが、unicode 順とした場合、「A → Ａ → あ」（2番目は全角のA）になるんでしたっけ？
@@ -66,6 +67,7 @@ unicode 調べてみました。（出典：<http://www.asahi-net.or.jp/~ax2s-km
 ##### 347976733
 
 2017/11/29 19:53 by KEINOS
+
 軽くQiitaのタグを検証してみたのですが、基本的に保存時に**半角カナは全角に変換**され**全角英数字は半角に変換されます**。
 
 **問題は混在していた場合**で、全角カナ＋半角英数字、全角英字＋半角数字などといった場合には、変換されないようです。
@@ -86,6 +88,7 @@ https://qiita.com/KEINOS_BOT/items/6ed50b45639e28911618
 ##### 347977348
 
 2017/11/29 19:55 by KEINOS
+
 ってか、[すでにかけてた](https://github.com/Qithub-BOT/scripts/blob/master/includes/functions.php.inc#L710)、、、。(´・ω・｀)
 ってことはソートすればOKってことですかね。
 
@@ -94,6 +97,7 @@ https://qiita.com/KEINOS_BOT/items/6ed50b45639e28911618
 ##### 348004190
 
 2017/11/29 21:36 by hidao80
+
 検証ありがとうござい💪
 
 ソートでいきましょう。😊

@@ -41,6 +41,7 @@ Qithub-BOT/items#14
 ##### 341961734
 
 2017/11/05 10:05 by hidao80
+
 @KEINOS さんにリアルタイムで看破されたのかと思って戦慄した。😅
 
 これが Side CI か…っ。
@@ -50,6 +51,7 @@ Qithub-BOT/items#14
 ##### 341966807
 
 2017/11/05 11:41 by KEINOS
+
 自分でもビビりました。「お、おれ、、なに勝手にブッた斬ってんの！」という感じ 😅 
 
 index.php の随時処理に組み込んでコミットしてみまーす。
@@ -60,6 +62,7 @@ index.php の随時処理に組み込んでコミットしてみまーす。
 ##### 341967053
 
 2017/11/05 11:45 by KEINOS
+
 動いた！楽しい！
 以下、DEV環境の動作テストです。よろしければマージで！
 - 標準テスト<br>https://blog.keinos.com/qithub_dev/?process=dice-roll
@@ -72,6 +75,7 @@ index.php の随時処理に組み込んでコミットしてみまーす。
 ##### 341970085
 
 2017/11/05 12:39 by KEINOS
+
 デプロイしました！
 
 - 標準テスト<br>https://blog.keinos.com/qithub/?process=dice-roll
