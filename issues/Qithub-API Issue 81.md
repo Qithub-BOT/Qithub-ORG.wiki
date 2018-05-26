@@ -33,32 +33,36 @@
 
 -----
 
-2017/12/17 22:33 by hidao80
+##### 352291319
 
+2017/12/17 22:33 by hidao80
 これでサクッと行ければ…
 
 [TeXの数式をPNG, GIFなどの画像に変換 その1](http://minus9d.hatenablog.com/entry/20111224/1324724159)
 
 -----
 
-2017/12/18 04:52 by KEINOS
+##### 352325707
 
+2017/12/18 04:52 by KEINOS
 CentOS7 + PHP でこう言うのも
 
 「[PHPでTeXをPDF化してくれるサービスを実装してみた](https://qiita.com/inductor/items/6be85d61ea7c47680100)」
 
 -----
 
-2017/12/18 10:50 by hidao80
+##### 352391772
 
+2017/12/18 10:50 by hidao80
 PDF では「用紙サイズ」という仕様が壁になりはしないでしょうか。🤔
 
 A5 とかでも Qiitadon にはデカすぎるような。もっと小さいサイズの PDF って作れるんでしょうか？ いまいち詳しくないもので。
 
 -----
 
-2017/12/18 13:01 by KEINOS
+##### 352419315
 
+2017/12/18 13:01 by KEINOS
 > PDF では「用紙サイズ」という仕様が壁になりはしないでしょうか。🤔
 
 そうか。そもそもトゥートに貼り付ける画像が用途のメイン理由なので、PDF → 画像変換も必要ですし無駄っすね。
@@ -66,8 +70,9 @@ A5 とかでも Qiitadon にはデカすぎるような。もっと小さいサ�
 
 -----
 
-2018/03/27 06:57 by KEINOS
+##### 376417871
 
+2018/03/27 06:57 by KEINOS
 Issue #91 の[コメント](https://github.com/Qithub-BOT/scripts/issues/91#issuecomment-375948604)で「[markdown-it-mathjax](https://github.com/classeur/markdown-it-mathjax)」について言及があったのですが、Node.js で使える Mathjax というものがありました。つまりサーバーサイドの MathJax。
 
 ## MathJax-Node
@@ -84,8 +89,9 @@ Node.js 自体が慣れていないのですが、どげんとCentOSなのでど
 
 -----
 
-2018/03/28 12:45 by hidao80
+##### 376873339
 
+2018/03/28 12:45 by hidao80
 関連情報見ました。良さげですね👍
 
 Node.js自体はパッケージマネージャのnpm（pythonのpipやrubyのgemに相当）がイケてるので、nodejsパッケージをCentOSに突っ込めさえすればそこからは簡単にいけそうな雰囲気です。
@@ -104,8 +110,9 @@ TeX、markdown-it-mathjaxをインストールするのはやめておきまし�
 
 -----
 
-2018/05/24 02:09 by KEINOS
+##### 391564462
 
+2018/05/24 02:09 by KEINOS
 [MathJax-Node](http://qithub.tk/api/version/?key=npm+package&type=program)のインストールが終わりました。
 
 SVG出力プログラムはインストールしていませんが、BOT側での実装なので、問題なければ close お願いし 💪 

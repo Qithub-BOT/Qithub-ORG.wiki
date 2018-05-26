@@ -29,8 +29,9 @@ PR #38 の “roll-dice”（旧dice-role）プラグインの処理結果を、
 
 -----
 
-2017/11/05 13:17 by KEINOS
+##### 341972501
 
+2017/11/05 13:17 by KEINOS
 PR #39 の適用を反映（masterからpull）し、下記 URL で 'dicecode' パラメーターの動作確認しました。
 
 https://blog.keinos.com/qithub_dev/?process=dice-roll&dicecode=3d3
@@ -38,14 +39,16 @@ https://blog.keinos.com/qithub_dev/?process=dice-roll&dicecode=3d3
 
 -----
 
-2017/11/05 13:17 by hidao80
+##### 341972516
 
+2017/11/05 13:17 by hidao80
 👍
 
 -----
 
-2017/11/05 13:22 by KEINOS
+##### 341972813
 
+2017/11/05 13:22 by KEINOS
 デプロイしましたー
 
 https://blog.keinos.com/qithub/?process=dice-roll&dicecode=10d6
@@ -53,8 +56,9 @@ https://blog.keinos.com/qithub/?process=dice-roll&dicecode=10d6
 
 -----
 
-2017/11/05 13:25 by hidao80
+##### 341972954
 
+2017/11/05 13:25 by hidao80
 なにげに README.md の整備もしていただいてますね。😳
 
 ありがとうござい💪❗️😁

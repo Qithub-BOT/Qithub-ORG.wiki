@@ -43,8 +43,9 @@ deny from all
 
 -----
 
-2017/10/03 11:25 by hidao80
+##### 333813506
 
+2017/10/03 11:25 by hidao80
 .htaccess を `_scripts` 内に置く方法に賛成です。
 
 次ような設定はどうでしょう？
@@ -59,8 +60,9 @@ deny from all
 
 -----
 
-2017/10/03 11:42 by hidao80
+##### 333816927
 
+2017/10/03 11:42 by hidao80
 htaccess に次の行を追加するだけでも良さそうです。
 
 ```
@@ -69,8 +71,9 @@ Options -ExecCGI
 
 -----
 
-2017/10/03 15:36 by KEINOS
+##### 333881571
 
+2017/10/03 15:36 by KEINOS
 ### 検証結果
 DEV環境で`/qithub_dev/_scripts/`に`.htaccess`を作成し以下を設定してみました。
 ```
@@ -95,8 +98,9 @@ deny from all
 
 -----
 
-2017/10/03 20:52 by hidao80
+##### 333974915
 
+2017/10/03 20:52 by hidao80
 👍 
 
 アクセス禁止 + CGI 不可にしておけば、ドメイン詐称に耐えられると思います。
@@ -105,14 +109,16 @@ deny from all
 
 -----
 
-2017/10/04 02:53 by KEINOS
+##### 334036595
 
+2017/10/04 02:53 by KEINOS
 では、当面触っちゃいやんなディレクトリはこれでということで 👍 
 
 -----
 
-2017/10/14 10:58 by KEINOS
+##### 336627429
 
+2017/10/14 10:58 by KEINOS
 ### .htaccessが設定されていません
 `systems/xxxxx`が叩けてしまっています。
 https://blog.keinos.com/qithub/system/get-qiita-new-items/main.php
@@ -124,6 +130,7 @@ https://github.com/Qithub-BOT/scripts/blob/master/system/.htaccess
 
 -----
 
-2017/10/14 11:03 by KEINOS
+##### 336627685
 
+2017/10/14 11:03 by KEINOS
 TL;DRを追加しました。

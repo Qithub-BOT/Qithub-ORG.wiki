@@ -68,8 +68,9 @@ ReToot! → https://qiitadon.com/share?text=${URL}
 
 -----
 
-2017/11/12 10:29 by hidao80
+##### 343727228
 
+2017/11/12 10:29 by hidao80
 > 上記トゥートと同内容（ReTootリンクなし） ＋ "#boostoot of ＠qithub" へのメンション付き
 
 「boostoot」って語呂が良くて👍
