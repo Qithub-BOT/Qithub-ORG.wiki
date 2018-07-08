@@ -24,4 +24,4 @@ Qithub エンコード前の JSON データは以下のフォーマットにな�
 
 ---
 
-▶︎ 次項「[`info.json`ファイルについて](https://github.com/Qithub-BOT/Qithub-CMD/wiki/%E3%80%8Cinfo.json%E3%80%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)」
+▶︎ 次項「[`info.json`ファイルについて](%E3%80%8Cinfo.json%E3%80%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)」
