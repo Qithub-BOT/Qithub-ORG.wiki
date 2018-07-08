@@ -63,7 +63,7 @@ Qithub コマンドを作成／設計するうえで大事なのは、基本的�
 ```sample.php
 <?php
 
-$data_encode = $argv(1); // 第１引数取得
+$data_encode = $argv(1); // スクリプトの第１引数取得
 $data_decode = urldecode($data_encode); // URLデコード
 $data_array  = json_decode($data_decode,JSON_OBJECT_AS_ARRAY); // JSON を PHP 配列にデコード
 
@@ -77,9 +77,9 @@ print_r($data_array);
 
 import sys, urllib.parse, json
 
-data_encode = sys.argv[1]
-data_decode = urllib.parse.unquote(data_encode)
-data_dict   = json.loads(data_decode)
+data_encode = sys.argv[1] # スクリプトの第１引数取得
+data_decode = urllib.parse.unquote(data_encode) # URLデコード
+data_dict   = json.loads(data_decode) # JSON を辞書形式にデコード
 
 print(data_dict)
 ```
