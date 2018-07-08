@@ -36,7 +36,7 @@ Qithub のコマンドは CC-BY-SA であるため、気兼ねなく自身のコ
 
 以下は上記 `info.json` の記述例を元に、コマンドの引数に渡される Qithub エンコード・データです。
 
-> %7B%22name_script%22%3A%22yourScript%22%2C%22args%22%3A%22xxxxxx%22%2C%22roll-dice-1%22%3A%7B%22status%22%3A%22ok%22%2C%22result%22%3A%228%22%7D%2C%22roll-dice-2%22%3A%7B%22status%22%3A%22ok%22%2C%22result%22%3A%2213%22%7D%7D
+> %7B%22name_script%22%3A%22your-script%22%2C%22args%22%3A%22xxxxxx%22%2C%22roll-dice-1%22%3A%7B%22status%22%3A%22ok%22%2C%22result%22%3A%228%22%7D%2C%22roll-dice-2%22%3A%7B%22status%22%3A%22ok%22%2C%22result%22%3A%2213%22%7D%7D
 
 ### URL デコード済みの JSON データ
 
@@ -44,7 +44,7 @@ Qithub のコマンドは CC-BY-SA であるため、気兼ねなく自身のコ
 
 ```json
 {
-    "name_script": "yourScript",
+    "name_script": "your-script",
     "args": "xxxxxx",
     "roll-dice-1": {
         "status": "ok",
@@ -56,3 +56,21 @@ Qithub のコマンドは CC-BY-SA であるため、気兼ねなく自身のコ
     }
 }
 ```
+
+## 動的に他の Qithub コマンドを実行したい場合
+
+コマンド自身が `info.json` を書き換えない限り、`info.json` に記載した事前リクエスト・コマンドは静的な（決め打ちの）ものになります。
+
+そのため、ユーザのリクエスト（`args`）の内容によって他のコマンドにリクエストできません（動的にリクエストできません）。
+
+そこで、将来的には Web API を提供する予定です。（エンドポイント： `https://qithub.tk/api/v1/`）
+
+未確定ですが、以下のようなフォーマットになる予定です。
+
+- ARG -> Qithubエンコードされたリクエスト
+- TOKEN -> Qithub API を使うためのアクセストークン
+
+```url
+https://qithub.tk/api/v1/your-script?ARG=%7B（中略）%7D%7D&TOKEN=XXXXXX
+```
+
