@@ -1,6 +1,6 @@
-本項では、各コマンドが実行時に引数で受け取った Qithub エンコードされた JSON フォーマットについて記載しています。
+本項では、各コマンドが実行時に引数で受け取ったデータ、つまり Qithub エンコードされた JSON フォーマットについて記載しています。
 
-Qithub コマンドやエンコードについては「[Qithubコマンドの基本概要](https://github.com/Qithub-BOT/Qithub-CMD/wiki/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E9%96%8B%E7%99%BA%E3%81%AE%E5%9F%BA%E6%9C%AC%E6%A6%82%E8%A6%81)」をご覧ください。
+Qithub コマンドやエンコードについては「[Qithubコマンドの基本概要](%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E9%96%8B%E7%99%BA%E3%81%AE%E5%9F%BA%E6%9C%AC%E6%A6%82%E8%A6%81)」をご覧ください。
 
 ## 基本 JSON フォーマット
 
@@ -91,8 +91,8 @@ print(data_dict)
 1. 各コマンドの `Main.xxx` と同階層に `info.json` ファイルが設置されている場合
 2. 各コマンドが上記 `info.json` にてユーザーにリクエストしている場合
 
-この `info.json` ファイルを設置することで、より高度なコマンドを作ることができますが、詳しくは『[`info.json` の仕様](https://github.com/Qithub-BOT/Qithub-CMD/wiki/%E3%80%8Cinfo.json%E3%80%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)』をご覧ください。
+この `info.json` ファイルを設置することで、より高度なコマンドを作ることができますが、詳しくは『[`info.json` の仕様](%E3%80%8Cinfo.json%E3%80%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)』をご覧ください。
 
 ---
 
-▶︎ 次項『[Qithub コマンドの返り値（出力）](https://github.com/Qithub-BOT/Qithub-CMD/wiki/Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E8%BF%94%E3%82%8A%E5%80%A4%EF%BC%88%E5%87%BA%E5%8A%9B%EF%BC%89)』
+▶︎ 次項『[Qithub コマンドの返り値（出力）](Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E8%BF%94%E3%82%8A%E5%80%A4%EF%BC%88%E5%87%BA%E5%8A%9B%EF%BC%89)』
