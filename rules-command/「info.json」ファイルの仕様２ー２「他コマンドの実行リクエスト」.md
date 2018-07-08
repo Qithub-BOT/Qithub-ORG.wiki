@@ -13,7 +13,7 @@ Qithub のコマンドは CC-BY-SA であるため、気兼ねなく自身のコ
 
 ### `info.json`ファイルのリクエスト例
 
-以下は "`info.json`" ファイルに「`roll-dice`」コマンドの実行を２回リクエストする記述例と、その実行結果をコマンドが引数で受け取る内容の例です。
+以下は "`info.json`" ファイルに「`roll-dice`」コマンドの実行を２回リクエストする記述例です。
 
 ```json
 {
@@ -34,9 +34,13 @@ Qithub のコマンドは CC-BY-SA であるため、気兼ねなく自身のコ
 
 ### コマンドが引数で受け取る内容（Qithubエンコード・データ）
 
+以下は上記 `info.json` の記述例を元に、コマンドの引数に渡される Qithub エンコード・データです。
+
 > %7B%22name_script%22%3A%22yourScript%22%2C%22args%22%3A%22xxxxxx%22%2C%22roll-dice-1%22%3A%7B%22status%22%3A%22ok%22%2C%22result%22%3A%228%22%7D%2C%22roll-dice-2%22%3A%7B%22status%22%3A%22ok%22%2C%22result%22%3A%2213%22%7D%7D
 
 ### URL デコード済みの JSON データ
+
+以下は、上記 Qithub エンコード・データをデコードした JSON の内容です。
 
 ```json
 {
