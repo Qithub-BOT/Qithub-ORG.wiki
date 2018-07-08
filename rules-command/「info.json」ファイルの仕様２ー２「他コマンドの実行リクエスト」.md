@@ -70,8 +70,9 @@ Qithub のコマンドは CC-BY-SA であるため、気兼ねなく自身のコ
 未確定ですが、以下のようなフォーマットになる予定です。
 
 ```url
-https://qithub.tk/api/v1/your-script?ARG=%7B（中略）%7D%7D&TOKEN=XXXXXX
+https://qithub.tk/api/v1/your-script?arg=%7B（中略）%7D%7D&token=XXXXXX
 ```
-- ARG -> Qithubエンコードされたリクエスト（コマンドの第１引数と同等）
-- TOKEN -> Qithub API を使うために `info.json` で予めリクエストして受け取ったアクセストークン
+- your-script： 使いたい他の Qithub コマンド名
+- arg： Qithubエンコードされたリクエスト（コマンドの第１引数と同等）
+- token： Qithub API を使うために `info.json` で予めリクエストして受け取ったアクセストークン
 
