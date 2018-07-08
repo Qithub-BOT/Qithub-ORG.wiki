@@ -63,14 +63,15 @@ Qithub のコマンドは CC-BY-SA であるため、気兼ねなく自身のコ
 
 そのため、ユーザのリクエスト（`args`）の内容によって他のコマンドにリクエストできません（動的にリクエストできません）。
 
-そこで、将来的には Web API を提供する予定です。（エンドポイント： `https://qithub.tk/api/v1/`）
+そこで、将来的には Web API を提供する予定です。
+
+- Qithub API のエンドポイント： `https://qithub.tk/api/v1/`
 
 未確定ですが、以下のようなフォーマットになる予定です。
-
-- ARG -> Qithubエンコードされたリクエスト
-- TOKEN -> Qithub API を使うためのアクセストークン
 
 ```url
 https://qithub.tk/api/v1/your-script?ARG=%7B（中略）%7D%7D&TOKEN=XXXXXX
 ```
+- ARG -> Qithubエンコードされたリクエスト（コマンドの第１引数と同等）
+- TOKEN -> Qithub API を使うために `info.json` で予めリクエストして受け取ったアクセストークン
 
