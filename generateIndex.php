@@ -19,6 +19,7 @@ namespace Qithub\Qithub_ORG_Wiki;
  * - JSON ファイルに存在しないファイルは一覧の最後に追加されます。
  */
 
+set_utf8_ja();
 
 /* [Constants] ============================================================== */
 
@@ -85,7 +86,7 @@ function generateLink($title, $link){
     $title = str_replace('-', ' ', $title);
     $link  = trim($link, '.md');
     $link  = str_replace(' ', '-', $link);
-    $link  = urlencode($link);
+    //$link  = urlencode($link);
 
     return "- [${title}](${link})" . PHP_EOL;
 }
@@ -233,4 +234,21 @@ function loadJsonAsArray($path_file_json)
 
     return json_decode(file_get_contents($path_file_json), JSON_OBJECT_AS_ARRAY);
 }
+
+/* ---------------------------------------------------------------------- [L] */
+
+function set_utf8_ja($timezone = 'Asia/Tokyo')
+{
+    if (! function_exists('mb_language')) {
+        die('This application requires mb_language.');
+    }
+
+    date_default_timezone_set($timezone);
+    setlocale(LC_ALL, 'ja_JP');
+    mb_language('ja');
+    mb_internal_encoding('UTF-8');
+    mb_http_output('UTF-8');
+    ob_start("mb_output_handler");
+}
+
 

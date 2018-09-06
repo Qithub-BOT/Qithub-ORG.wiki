@@ -1,4 +1,4 @@
 # 目次
 
-- [Qithub コマンド Wiki](Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-Wiki)
-- [Qithub ORG ルール](Qithub-ORG-%E3%83%AB%E3%83%BC%E3%83%AB)
+- [Qithub コマンド Wiki](Qithub-コマンド-Wiki)
+- [Qithub ORG ルール](Qithub-ORG-ルール)
