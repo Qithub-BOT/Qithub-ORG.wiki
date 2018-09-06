@@ -1,2 +1,2 @@
-- 何で`Qithub-BOT` Organization の下に `Qithub-ORG` があるのですか？逆では？
+- **何で`Qithub-BOT` Organization の下に `Qithub-ORG` があるのですか？逆では？**
     - この Organization（サークル）はもともと、Qiita 記事や Qiitadon のトゥートを扱う BOT を作ろうと始まりました。[皮算用な話で盛り上がっていく](https://github.com/Qithub-BOT/Qithub-ORG/issues/14)うちに、BOT でないリポジトリも増えたため、取りまとめ用のリポジトリとして `Qithub-BOT/Qithub-ORG` があります。また、[`QitHub`](https://github.com/Qithub) が、すでに過去に取られていたというのも理由としてあります。
