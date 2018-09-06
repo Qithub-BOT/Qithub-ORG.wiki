@@ -80,6 +80,9 @@ function getIndexedList()
 }
 
 function generateLink($title, $link){
+    $link = trim($link, '.md');
+    $link = rawurlencode($link);
+
     return "[${title}](${link})" . PHP_EOL;
 }
 
@@ -97,7 +100,7 @@ foreach($list_file as $name_dir)
     // 目次の追加
     foreach($list_files as $name_file){
         $title_file     = trim($name_file, '.md');
-        $markdown_body .= "- [${title_file}](${name_file})" . PHP_EOL;        
+        $markdown_body .= generateLink($title_file,$name_file);        
     }
     $markdown_body .= PHP_EOL;
 
@@ -106,7 +109,7 @@ foreach($list_file as $name_dir)
     $name_file_markdown = getNameMarkdown($title_dir);
     if( file_put_contents($name_file_markdown, $markdown_body)){
         echo 'OK', PHP_EOL;
-        $markdown_sidebar .= "- [${title_dir}](${name_file_markdown})" . PHP_EOL;
+        $markdown_sidebar .= generateLink($title_dir, $name_file_markdown);
     }
 
     echo $markdown_body, PHP_EOL; 
