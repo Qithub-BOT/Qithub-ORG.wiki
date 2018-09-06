@@ -19,6 +19,7 @@ namespace Qithub\Qithub_ORG_Wiki;
  * - JSON ファイルに存在しないファイルは一覧の最後に追加されます。
  */
 
+
 /* [Constants] ============================================================== */
 
 const DIR_SEP      = DIRECTORY_SEPARATOR;
@@ -84,7 +85,7 @@ function generateLink($title, $link){
     $title = str_replace('-', ' ', $title);
     $link  = trim($link, '.md');
     $link  = str_replace(' ', '-', $link);
-    $link  = rawurlencode($link);
+    $link  = urlencode($link);
 
     return "- [${title}](${link})" . PHP_EOL;
 }
