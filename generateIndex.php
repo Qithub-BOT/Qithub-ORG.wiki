@@ -26,7 +26,7 @@ set_utf8_ja();
 const DIR_SEP      = DIRECTORY_SEPARATOR;
 const EXT_JSON     = '.json';
 const EXT_MARKDOWN = '.md';
-const NAME_SIDEBAR = '_Sidebar.md'; 
+const NAME_SIDEBAR = '_Sidebar.md';
 
 define("PATH_DIR_CURR", dirname(__FILE__));
 
@@ -58,43 +58,19 @@ foreach ($list_dir as $name_dir) {
     $list_new       = getListNameFile($name_dir);
     $result_array   = compareList($list_old, $list_new);
     $result_json    = convertArrayToJson($result_array);
-    
+
     echo "Generating JSON file of : ${name_dir} ... ";
-    if( file_put_contents($name_file_json, $result_json)){
+    if (file_put_contents($name_file_json, $result_json)) {
         echo 'OK', PHP_EOL;
         $list_file[] = $name_dir;
     }
 }
 
-$markdown_sidebar = '# 目次' . PHP_EOL . PHP_EOL;
-
+$markdown_sidebar  = '# 目次' . PHP_EOL . PHP_EOL;
 $markdown_sidebar .= getIndexedList();
 
-function getIndexedList()
-{
-    global $indexed, $description_dir;
-
-    $result = '';
-    foreach($indexed as $name_dir => $link){
-        $title   = getValue($name_dir, $description_dir, $name_dir);
-        $result .= generateLink($title, $link);   
-    }
-}
-
-function generateLink($title, $link){
-    
-    $title = str_replace('-', ' ', $title);
-    $link  = trim($link, '.md');
-    $link  = str_replace(' ', '-', $link);
-    $link  = macFileNameNormalizer::normalizeUtf8MacFileName($link);
-    $link  = urlencode($link);
-
-    return "- [${title}](${link})" . PHP_EOL;
-}
-
 // Markdown ファイルの作成
-foreach($list_file as $name_dir)
-{
+foreach ($list_file as $name_dir) {
     global $description_dir;
 
     $name_file_json = getNameJsonFromNameDir($name_dir);
@@ -104,30 +80,30 @@ foreach($list_file as $name_dir)
     // タイトルの追加
     $markdown_body  = "# ${title_dir} の一覧" . PHP_EOL . PHP_EOL;
     // 目次の追加
-    foreach($list_files as $name_file){
+    foreach ($list_files as $name_file) {
         $title_file     = trim($name_file, '.md');
-        $markdown_body .= generateLink($title_file,$name_file);        
+        $markdown_body .= generateLink($title_file, $name_file);
     }
     $markdown_body .= PHP_EOL;
 
     // 目次ファイルの作成
     echo "Generating Table of contents file ... ";
     $name_file_markdown = getNameMarkdown($title_dir);
-    if( file_put_contents($name_file_markdown, $markdown_body)){
+    if (file_put_contents($name_file_markdown, $markdown_body)) {
         echo 'OK', PHP_EOL;
         $markdown_sidebar .= generateLink($title_dir, $name_file_markdown);
     }
 
-    echo $markdown_body, PHP_EOL; 
+    echo $markdown_body, PHP_EOL;
 }
 
 echo "Generating Index file ... ";
 
-if( file_put_contents(NAME_SIDEBAR, $markdown_sidebar) ){
+if (file_put_contents(NAME_SIDEBAR, $markdown_sidebar)) {
     echo 'OK', PHP_EOL;
 }
 
-echo $markdown_sidebar, PHP_EOL;   
+echo $markdown_sidebar, PHP_EOL;
 
 die('DONE');
 
@@ -140,20 +116,20 @@ function compareList(array $list_old, array $list_current)
     $result = [];
 
     // 削除済みファイルの更新
-    foreach($list_old as $file){
-        if( in_array($file, $list_current)){
+    foreach ($list_old as $file) {
+        if (in_array($file, $list_current)) {
             $result[] = $file;
         }
     }
 
     // 新規ファイルの追加
-    foreach($list_current as $file){
-        if(! in_array($file, $result)){
+    foreach ($list_current as $file) {
+        if (! in_array($file, $result)) {
             $result[] = $file;
         }
     }
-    
-    return $result;    
+
+    return $result;
 }
 
 function convertArrayToJson(array $array)
@@ -165,6 +141,31 @@ function convertArrayToJson(array $array)
 
 /* ---------------------------------------------------------------------- [G] */
 
+function generateLink($title, $link)
+{
+
+    $title = str_replace('-', ' ', $title);
+    $link  = trim($link, '.md');
+    $link  = str_replace(' ', '-', $link);
+    $link  = macFileNameNormalizer::normalizeUtf8MacFileName($link);
+    $link  = urlencode($link);
+
+    return "- [${title}](${link})" . PHP_EOL;
+}
+
+function getIndexedList()
+{
+    global $indexed, $description_dir;
+
+    $result = '';
+    foreach ($indexed as $name_dir => $link) {
+        $title   = getValue($name_dir, $description_dir, $name_dir);
+        $result .= generateLink($title, $link);
+    }
+
+    return $result;
+}
+
 function getListDirToOmit()
 {
     global $indexed;
@@ -173,7 +174,7 @@ function getListDirToOmit()
     $list_name_dir_to_omit[] = '.';
     $list_name_dir_to_omit[] = '..';
     $list_name_dir_to_omit[] = '.git';
-    
+
     return $list_name_dir_to_omit;
 }
 
@@ -217,7 +218,7 @@ function getNameJsonFromNameDir($name_dir)
 
 function getNameMarkdown($name_file)
 {
-    return $name_file . EXT_MARKDOWN;   
+    return $name_file . EXT_MARKDOWN;
 }
 
 function getValue($key, array $array, $default = false)
@@ -252,10 +253,12 @@ function set_utf8_ja($timezone = 'Asia/Tokyo')
     ob_start("mb_output_handler");
 }
 
+/* [Classess] =============================================================== */
+
 /* ---------------------------------------------------------------------- [M] */
 
 /**
- * Macのファイル名をきれいにしてくれるためだけのクラス
+ * Macのファイル名の濁点／半濁点文字が２文字扱いなのを１文字にするクラス
  * （濁点／半濁点をNFD形式⇒NFC形式に変換）
  * Copyright: https://qiita.com/Maranello/items/0638b71621c403cdd8c3
  */
@@ -267,12 +270,12 @@ class macFileNameNormalizer
      * @param string $string
      * @return string
      */
-    static public function normalizeUtf8MacFileName($string)
+    public static function normalizeUtf8MacFileName($string)
     {
-        $newString = '';
+        $newString  = '';
         $beforeChar = '';
         //基本的に一文字前の文字を一文字ずつ繋げていくので、文字数よりも一回ルー
-        // プが多い
+        //プが多い
         for ($i = 0; $i <= mb_strlen($string, 'UTF-8'); $i++) {
             $nowChar = mb_substr($string, $i, 1, 'UTF-8');
             if ($nowChar == hex2bin('e38299')) { //Macの濁点
@@ -306,7 +309,7 @@ class macFileNameNormalizer
      * @param boolean $half
      * @return string
      */
-    static public function macConvertKana($char, $half = false)
+    public static function macConvertKana($char, $half = false)
     {
         $retChar = '';
         if ($char) {
