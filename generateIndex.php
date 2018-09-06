@@ -75,15 +75,16 @@ function getIndexedList()
     $result = '';
     foreach($indexed as $name_dir => $link){
         $title   = getValue($name_dir, $description_dir, $name_dir);
-        $result .= '- ' . generateLink($title, $link);   
+        $result .= generateLink($title, $link);   
     }
 }
 
 function generateLink($title, $link){
     $link = trim($link, '.md');
+    $link = str_replace(' ', '-', $link);
     $link = rawurlencode($link);
 
-    return "[${title}](${link})" . PHP_EOL;
+    return "- [${title}](${link})" . PHP_EOL;
 }
 
 // Markdown ファイルの作成
