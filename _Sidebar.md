@@ -1,2 +1,4 @@
-- [Qithub コマンド Wiki](Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E9%96%8B%E7%99%BA-Wiki--%5BTOP%5D)
-- [旧リポジトリのIssue一覧](Issue-list-of-Qithub-API)
+# 目次
+
+- [Qithub コマンド Wiki](Qithub コマンド Wiki.md)
+- [Qithub ORG ルール](Qithub ORG ルール.md)
