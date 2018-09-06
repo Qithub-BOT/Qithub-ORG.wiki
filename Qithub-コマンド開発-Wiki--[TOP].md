@@ -3,6 +3,8 @@
 Qithub コマンドとは、Qithub BOT がトゥートで受け取り実行するコマンドの総称です。各コマンドは、プログラム言語を問わず CLI 経由で呼び出されるコマンドです。なお、各コマンドは Qithub コマンド専用のリポジトリ「[Qithub-CMD](https://github.com/Qithub-BOT/Qithub-CMD)」で管理されています。
 
 ### About
+
+- [Qithub コマンドについて](https://github.com/Qithub-BOT/Qithub-CMD/blob/master/README.md)
 - [どんなコマンドを作ればいいの？](%E3%81%A9%E3%82%93%E3%81%AA%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E4%BD%9C%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%E3%81%AE%EF%BC%9F)
 - [作ったコマンドはどうすればいいの？](%E4%BD%9C%E3%81%A3%E3%81%9F%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AF%E3%81%A9%E3%81%86%E3%81%99%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%E3%81%AE%EF%BC%9F)
 - [コマンド開発の基本概要](%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E9%96%8B%E7%99%BA%E3%81%AE%E5%9F%BA%E6%9C%AC%E6%A6%82%E8%A6%81)
