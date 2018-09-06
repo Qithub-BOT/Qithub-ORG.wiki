@@ -80,9 +80,11 @@ function getIndexedList()
 }
 
 function generateLink($title, $link){
-    $link = trim($link, '.md');
-    $link = str_replace(' ', '-', $link);
-    $link = rawurlencode($link);
+    
+    $title = str_replace('-', ' ', $title);
+    $link  = trim($link, '.md');
+    $link  = str_replace(' ', '-', $link);
+    $link  = rawurlencode($link);
 
     return "- [${title}](${link})" . PHP_EOL;
 }
