@@ -42,6 +42,7 @@ Token names are:
   - qithub	Qithub(bot) 本番用アクセストークン。@qithub@qiitadon.com
   - qithub-dev	Qithub(bot) テスト用アクセストークン。@keinos_bot@qiitadon.com
   - qiitime	Qiitime 用アクセストークン。@QiiTime@qiitadon.com
+  - test	取得テストや表示確認のためのダミートークン。
 ```
 
 ### 呼び出し例
