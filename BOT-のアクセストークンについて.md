@@ -66,3 +66,9 @@ import commands
 
 access_token = commands.getoutput('gettoken qiitadon qithub')
 ```
+
+### 事前テスト
+
+当然サーバーにアップしないと動作テストできないため毎回 PR を出すのは現実的ではありません。
+
+[自分のリポジトリを `https://dev.qithub.tk/` にマウントできる](https://github.com/Qithub-BOT/Qithub-ORG/issues/109)仕組みがあるので、そちらでテストください。（その際は、**本番トークンを呼び出さないように注意**してね）
