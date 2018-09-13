@@ -1,18 +1,25 @@
 {
-    "root_file": [],
+    "root_file": [
+        "_Footer.md"
+    ],
     "name_dir_map": {
         "issues": "旧リポジトリの Issue 一覧",
         "rules-bot": "Qithub BOT の仕様",
         "rules-command": "Qithub コマンドの仕様",
-        "rules-general": "Qithub ORG のルール"
+        "rules-general": "Qithub ORG のルール",
+        "rules-qiita-items": "Qiitaコラボ記事の仕様",
+        "rules-repo": "リポジトリのルール",
+        "rules-server": "Qithub サーバの仕様"
     },
     "rules-bot": [
+        "Qithub-用語.md",
+        "この-BOT-の機能について.md",
+        "BOT-開発における主な開発の流れ.md",
+        "トゥートの公開範囲の仕様.md",
         "BOT-の動作.md",
         "BOT-の必須機能.md",
         "BOT-のアカウント.md",
-        "BOT-のアクセストークンについて.md",
-        "BOT-開発における主な開発の流れ.md",
-        "この-BOT-の機能について.md"
+        "プラグイン仕様.md"
     ],
     "rules-command": [
         "Qithub-コマンド開発-Wiki--[TOP].md",
@@ -33,27 +40,31 @@
         "[PHP]-Composer-で-Qithub-コマンドをインストール.md"
     ],
     "rules-general": [
-        "FAQ-よくありそうな質問.md",
-        "Issue-のルール.md",
+        "ポリシー、コンセプト.md",
+        "公式ドメインについて.md",
         "Organization-全体で使われる用語集.md",
-        "Qiitaコラボ記事-目次.md",
-        "Qithub-ORG-リポジトリのディレクトリ構成.md",
-        "Qithub-用語.md",
-        "企画.md",
-        "勧誘方針.md",
         "チーム分担.md",
         "ライセンス.md",
-        "ブランチ、PR、マージのルール.md",
-        "ラベルのルール.md",
-        "リポジトリ管理-(BOT-開発におけるマージの基準とデプロイ).md",
-        "プラグイン仕様.md",
+        "企画.md",
+        "勧誘方針.md",
+        "FAQ-よくありそうな質問.md"
+    ],
+    "rules-qiita-items": [
+        "Qiitaコラボ記事-目次.md",
         "記事原稿の保管パス.md",
-        "公式ドメインについて.md",
-        "記事の取り扱いについて.md",
-        "デプロイ先の必須機能.md",
-        "トゥートの公開範囲の仕様.md",
-        "ポリシー、コンセプト.md",
+        "記事のフォーマット（タグとライセンス）.md",
+        "記事の取り扱いについて.md"
+    ],
+    "rules-repo": [
+        "Issue-のルール.md",
+        "ラベルのルール.md",
+        "ブランチ、PR、マージのルール.md",
+        "リポジトリ管理-(BOT-開発におけるマージの基準とデプロイ).md"
+    ],
+    "rules-server": [
+        "Qithub-ORG-リポジトリのディレクトリ構成.md",
         "セキュリティ：スクリプトの直接実行.md",
-        "記事のフォーマット（タグとライセンス）.md"
+        "デプロイ先の必須機能.md",
+        "アクセストークンについて.md"
     ]
 }
