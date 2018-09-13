@@ -8,7 +8,7 @@
         "rules-general": "Qithub ORG のルール",
         "rules-qiita-items": "Qiitaコラボ記事の仕様",
         "rules-repo": "リポジトリのルール",
-        "rules-server": "Qithub サーバの仕様",
+        "rules-server": "Qithub サーバーの仕様",
         "issues": "旧リポジトリの Issue 一覧"
     },
     "rules-bot": [
