@@ -1,9 +1,9 @@
 {
     "root_file": [
-        "_Footer.md"
+        "_Footer.md",
+        "QiiTime-のアカウント情報.md"
     ],
     "name_dir_map": {
-        "issues": "旧リポジトリの Issue 一覧",
         "rules-bot": "Qithub BOT の仕様",
         "rules-command": "Qithub コマンドの仕様",
         "rules-general": "Qithub ORG のルール",

@@ -42,13 +42,11 @@ const STATUS_OK = 0; // 成功時の exit() ステータス. 失敗の場合は�
 /* [Settings] =============================================================== */
 
 // 一覧作成の対象外ディレクトリとファイル
-$list_dir_unlist  = [ 'issues', 'table_of_contents', ];
+$list_dir_unlist  = [ 'table_of_contents', ];
 $list_file_unlist = [ '_Sidebar.md', 'Home.md'];
 
 // 手動目次追加（目次付きディレクトリの手動追加）
-$list_dir_listed = [
-    'issues' => 'Issue-list-of-Qithub-API.md',
-];
+$list_dir_listed = [];
 
 // 現在の（古い）一覧取得
 $list_index_old = loadJsonAsArray(NAME_FILE_INDEX);
