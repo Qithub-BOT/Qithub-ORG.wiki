@@ -3,13 +3,13 @@
         "_Footer.md"
     ],
     "name_dir_map": {
+        "issues": "旧リポジトリの Issue 一覧",
         "rules-bot": "Qithub BOT の仕様",
         "rules-command": "Qithub コマンドの仕様",
         "rules-general": "Qithub ORG のルール",
         "rules-qiita-items": "Qiitaコラボ記事の仕様",
         "rules-repo": "リポジトリのルール",
-        "rules-server": "Qithub サーバーの仕様",
-        "issues": "旧リポジトリの Issue 一覧"
+        "rules-server": "Qithub サーバーの仕様"
     },
     "rules-bot": [
         "Qithub-用語.md",
