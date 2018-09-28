@@ -25,3 +25,7 @@
 ## fork 先からのマージ手順 ([scripts #60](https://github.com/Qithub-BOT/scripts/issues/60))
 
 Fork 先のブランチは origin (Qithub-BOT/*) の master に直接 PR してよい。
+
+## 既存の PR へのコミットは、必ずPR を立てたユーザーの許可を取ってから行うこと。 ([items #157](https://github.com/Qithub-BOT/Qithub-ORG/issues/157))
+
+既存の PR に許可を得ず勝手にコミットしてしまうと、PR を立てたユーザーが修正したかった内容と**異なる内容に改変されてしまう**可能性がある。 既存の PR に「良くない点」や「もっとこうした方がいい点」がある場合には、その内容を PR にコメントして**コミットする許可を取ってからコミットする**こと。
