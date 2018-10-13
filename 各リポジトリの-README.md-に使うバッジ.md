@@ -3,8 +3,11 @@
 
 ### 色 ([Issue #135](https://github.com/Qithub-BOT/Qithub-ORG/issues/135#issuecomment-420913842))
 
+掲載が必須でない、任意のバッジは特に色の制限はありません。
+
 | 色名 | 用途 | サンプル | 備考 |
 | :--- | :--- | :---: | :--- |
+| blue | Organization 内**全体で共通**<br>**掲載が必須** | ![](https://img.shields.io/badge/blue-%E9%9D%92%E8%89%B2-blue.svg) ||
 | brightgreen | **リポジトリごとに任意**に決めていい<br>**掲載が必須** | ![](https://img.shields.io/badge/brightgreen-%E7%B7%91%EF%BC%88%E6%98%8E%EF%BC%89-brightgreen.svg) | |
 | green| 未定 | ![](https://img.shields.io/badge/green-%E7%B7%91-green.svg) | |
 | yellowgreen| 未定 | ![](https://img.shields.io/badge/yellowgreen-%E9%BB%84%E7%B7%91-yellowgreen.svg) ||
@@ -12,17 +15,30 @@
 | orange | 未定 | ![](https://img.shields.io/badge/orange-%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E8%89%B2-orange.svg) ||
 | red | 未定 | ![](https://img.shields.io/badge/red-%E8%B5%A4%E8%89%B2-red.svg) ||
 | lightgray | 未定 | ![](https://img.shields.io/badge/lightgray-%E7%81%B0%E8%89%B2%EF%BC%88%E6%98%8E%EF%BC%89-lightgrey.svg) ||
-| blue | Organization 内**全体で共通**<br>**掲載が必須** | ![](https://img.shields.io/badge/blue-%E9%9D%92%E8%89%B2-blue.svg) ||
 
 ### スタイル ([Issue #153](https://github.com/Qithub-BOT/Qithub-ORG/issues/135#issuecomment-421225911))
 
 - 「`flat`」（デフォルト）
 - ![](https://img.shields.io/badge/style-flat-green.svg?longCache=true&style=flat)
 
+### 制定済みバッジ([Issue #153](https://github.com/Qithub-BOT/Qithub-ORG/issues/135))
 
-### コミットの言語 ([Issue #123](https://github.com/Qithub-BOT/Qithub-ORG/issues/123#issuecomment-419617592))
+#### 掲載が必須
+![参加ポリシー](http://img.shields.io/badge/policy-Qithub%203原則-blue.svg)
 
-- ![コミットは日本語で](https://img.shields.io/badge/commit_msg-ja-brightgreen.svg)
-  - `![コミットは日本語で](https://img.shields.io/badge/commit_msg-ja-brightgreen.svg)`
-- ![Commit messages in English](https://img.shields.io/badge/commit_msg-en-brightgreen.svg)
-  - `![Commit messages in English](https://img.shields.io/badge/commit_msg-en-brightgreen.svg)`
+#### 該当項目は掲載が必須
+![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-brightgreen.svg)
+![日本語ドキュメント](https://img.shields.io/badge/document-ja__JP-brightgreen.svg) ![Documents in English](https://img.shields.io/badge/document-en__US-brightgreen.svg) ![Documents in Multi-language](https://img.shields.io/badge/document-ja__JP%20en__US-brightgreen.svg)
+![日本語コミットメッセージ](https://img.shields.io/badge/Commit%20message-ja__JP-brightgreen.svg)
+![日本語ソース内コメント](https://img.shields.io/badge/code%20comment-ja__JP-brightgreen.svg)
+
+
+```
+![参加ポリシー](http://img.shields.io/badge/policy-Qithub%203原則-blue.svg)
+![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-brightgreen.svg)
+![日本語ドキュメント](https://img.shields.io/badge/document-ja__JP-brightgreen.svg)
+![Documents in English](https://img.shields.io/badge/document-en__US-brightgreen.svg)
+![Documents in Multi-language](https://img.shields.io/badge/document-ja__JP%20en__US-brightgreen.svg)
+![日本語コミットメッセージ](https://img.shields.io/badge/Commit%20message-ja__JP-brightgreen.svg)
+![日本語ソース内コメント](https://img.shields.io/badge/code%20comment-ja__JP-brightgreen.svg)
+```
