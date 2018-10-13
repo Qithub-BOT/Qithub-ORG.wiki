@@ -42,3 +42,7 @@
 ![日本語コミットメッセージ](https://img.shields.io/badge/Commit%20message-ja__JP-brightgreen.svg)
 ![日本語ソース内コメント](https://img.shields.io/badge/code%20comment-ja__JP-brightgreen.svg)
 ```
+
+### 推奨
+
+参加ポリシーのバッジは、[Wiki の該当項目](https://github.com/Qithub-BOT/Qithub-ORG/wiki/%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%80%81%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88)もしくは [Qithub-ORG のトップ](https://github.com/Qithub-BOT/Qithub-ORG)へのリンクを貼ることが推奨されています。
