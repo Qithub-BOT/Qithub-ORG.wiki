@@ -28,19 +28,19 @@
 
 #### 該当項目は掲載が必須
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-brightgreen.svg)
-![日本語ドキュメント](https://img.shields.io/badge/document-ja__JP-brightgreen.svg) ![Documents in English](https://img.shields.io/badge/document-en__US-brightgreen.svg) ![Documents in Multi-language](https://img.shields.io/badge/document-ja__JP%20en__US-brightgreen.svg)
-![日本語コミットメッセージ](https://img.shields.io/badge/Commit%20message-ja__JP-brightgreen.svg)
-![日本語ソース内コメント](https://img.shields.io/badge/code%20comment-ja__JP-brightgreen.svg)
+![日本語ドキュメント](https://img.shields.io/badge/document-ja-brightgreen.svg) ![Documents in English](https://img.shields.io/badge/document-en-brightgreen.svg) ![Documents in Multi-language](https://img.shields.io/badge/document-ja%20en-brightgreen.svg)
+![日本語コミットメッセージ](https://img.shields.io/badge/Commit%20message-ja-brightgreen.svg)
+![日本語ソース内コメント](https://img.shields.io/badge/code%20comment-ja-brightgreen.svg)
 
 
 ```
 ![参加ポリシー](http://img.shields.io/badge/policy-Qithub%203原則-blue.svg)
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-brightgreen.svg)
-![日本語ドキュメント](https://img.shields.io/badge/document-ja__JP-brightgreen.svg)
-![Documents in English](https://img.shields.io/badge/document-en__US-brightgreen.svg)
-![Documents in Multi-language](https://img.shields.io/badge/document-ja__JP%20en__US-brightgreen.svg)
-![日本語コミットメッセージ](https://img.shields.io/badge/Commit%20message-ja__JP-brightgreen.svg)
-![日本語ソース内コメント](https://img.shields.io/badge/code%20comment-ja__JP-brightgreen.svg)
+![日本語ドキュメント](https://img.shields.io/badge/document-ja-brightgreen.svg)
+![Documents in English](https://img.shields.io/badge/document-en-brightgreen.svg)
+![Documents in Multi-language](https://img.shields.io/badge/document-ja%20en-brightgreen.svg)
+![日本語コミットメッセージ](https://img.shields.io/badge/Commit%20message-ja-brightgreen.svg)
+![日本語ソース内コメント](https://img.shields.io/badge/code%20comment-ja-brightgreen.svg)
 ```
 
 ### 推奨
